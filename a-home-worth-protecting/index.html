@@ -89,7 +89,7 @@ const VIDEO_ID = 'dWblLoEizq0';
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
 const p = document.getElementById('player');
 p.innerHTML = /^[\w-]{11}$/.test(VIDEO_ID)
-  ? `<iframe src="https://www.youtube-nocookie.com/embed/${VIDEO_ID}" title="A Home Worth Protecting (video)" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe>`
+  ? `<iframe src="https://www.youtube-nocookie.com/embed/${VIDEO_ID}" title="A Home Worth Protecting (video)" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe>`
   : `<img src="img/cover.jpg" alt="Title card: A Home Worth Protecting, over a calm beach and blue sky"><span class="soon">Video coming soon</span>`;
 
 const FB = [
