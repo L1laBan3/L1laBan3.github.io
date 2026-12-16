@@ -4,82 +4,226 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌿</text></svg>">
-<title>Shania L. Brace · Projects</title>
-<meta name="claude:search" content="A personal project homepage that lists interactive data explorers about mangroves and coastal climate, each opening on its own page. A short introduction sits above large project cards with a map image, a description and the data used, in deep mangrove green.">
-<meta property="og:title" content="Shania L. Brace · Projects">
+<title>Shania L. Brace · Portfolio</title>
+<meta name="claude:search" content="A personal portfolio for an environmental scientist working on mangroves and coastal climate: featured interactive map projects and a StoryMap as image cards, then research and work experience, education, skills and service. Deep mangrove green header with clean white sections.">
+<meta name="description" content="Shania L. Brace: mangrove and coastal climate research, geospatial analysis and science communication.">
+<meta property="og:title" content="Shania L. Brace · Portfolio">
 <meta property="og:image" content="img/guiana-mangroves.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#f7f8f3,#0f1a14);--ink:light-dark(#13241a,#e6efe8);--mute:light-dark(#4d6152,#9fb5a5);--deep:light-dark(#2d4a33,#1b3022);--line:light-dark(#d5ddd3,#2a3d30);--card:light-dark(#ffffff,#152219)}
+:root{color-scheme:light dark;--bg:light-dark(#f7f8f3,#0f1a14);--ink:light-dark(#13241a,#e6efe8);--mute:light-dark(#4d6152,#9fb5a5);--deep:light-dark(#2d4a33,#1b3022);--line:light-dark(#d5ddd3,#2a3d30);--card:light-dark(#ffffff,#152219);--acc:light-dark(#2d4a33,#9fc19c)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Overpass,system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{font-weight:800;line-height:1.05;margin:0}
+h2{font-size:clamp(28px,4vw,40px)}h3{font-size:19px;line-height:1.25}
 a{color:inherit}.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.scroll{overflow-x:auto}html{scroll-padding-top:64px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 
 <style>
-header{background:var(--deep);color:#f2f6ef;padding:44px 0 120px}
-header h1{font-size:clamp(36px,6vw,52px)}
-header p{margin:14px 0 0;max-width:62ch;font-size:18px;color:#d7e3d6}
-.facts{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:20px;font-size:15px;color:#c5d6c3}
-.facts span{border-top:2px solid #9fc19c;padding-top:6px}
+header{background:var(--deep);color:#f2f6ef;padding:44px 0 34px}
+header h1{font-size:clamp(38px,6vw,52px)}
+header p{margin:14px 0 0;max-width:64ch;font-size:18px;color:#d7e3d6}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.links a{color:#f2f6ef;text-decoration:none;font-weight:600;border:1px solid #6f8f72;border-radius:999px;padding:9px 16px;min-height:44px;display:inline-flex;align-items:center}
+.links a:hover,.links a:focus-visible{background:#3d5c44;outline:none}
+nav.secs{background:var(--deep);border-top:1px solid #3d5c44}
+nav.secs .wrap{display:flex;gap:24px;padding-top:9px;padding-bottom:11px;white-space:nowrap}
+nav.secs a{color:#e6efe4;text-decoration:none;font-weight:600;font-size:15px;flex:none}
+nav.secs a:hover{text-decoration:underline}
+@media(min-width:900px){nav.secs{position:sticky;top:0;z-index:10}}
 </style>
 <header><div class="wrap">
   <h1>Shania L. Brace</h1>
-  <p>Mapping how coastal wetlands change and what that means for carbon and climate, with a focus on the mangroves of the Guiana Shield.</p>
-  <div class="facts">
-    <span>MSc Planetary Health, University of Edinburgh</span>
-    <span>BS Environmental Science, Howard University</span>
-    <span>Warming-Induced Emissions program, Spark Climate Solutions</span>
+  <p>MSc Planetary Health student at the University of Edinburgh, researching mangrove ecology, conservation and restoration in Guyana and the wider Guiana Shield.</p>
+  <div class="links">
+    <a href="mailto:shaniabrace@gmail.com">shaniabrace@gmail.com</a>
+    <a href="https://www.linkedin.com/in/shaniabrace/">LinkedIn</a>
+    <a href="https://github.com/L1laBan3">GitHub</a>
   </div>
 </div></header>
+<nav class="secs"><div class="wrap scroll">
+  <a href="#about">About</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#service">Service</a>
+</div></nav>
 
 <style>
-main .wrap{margin-top:-88px}
-.proj{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;text-decoration:none;color:var(--ink);box-shadow:0 6px 24px #0000001a;margin-bottom:22px}
-.proj:hover,.proj:focus-visible{outline:none;border-color:var(--deep);box-shadow:0 0 0 3px #7f9c7d}
-.proj img{width:100%;height:100%;object-fit:cover;display:block;aspect-ratio:1200/630}
-.proj div{padding:26px 28px;display:flex;flex-direction:column;gap:12px}
-.proj h2{font-size:clamp(26px,3.2vw,36px)}
-.proj p{margin:0;color:var(--mute)}
-.proj .data{font-size:14px}
-.proj .go{margin-top:auto;font-weight:800;color:var(--deep)}
-:root[data-theme=dark] .proj .go{color:#9fc19c}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .proj .go{color:#9fc19c}}
-@media(max-width:820px){.proj{grid-template-columns:1fr}}
-.about{max-width:70ch;margin:40px 0 56px;color:var(--mute);font-size:15px}
-footer{background:var(--deep);color:#d7e3d6;padding:22px 0;font-size:14px}
+section{padding:52px 0;border-bottom:1px solid var(--line)}
+section .lead{color:var(--mute);margin:10px 0 0;max-width:68ch}
+.feat{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;text-decoration:none;color:var(--ink);margin-top:26px}
+.feat img{width:100%;height:100%;object-fit:cover;display:block;aspect-ratio:1200/630}
+.feat .body{padding:26px 28px;display:flex;flex-direction:column;gap:12px}
+.feat h3{font-size:clamp(24px,3vw,32px);line-height:1.1}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px;margin-top:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;text-decoration:none;color:var(--ink);display:flex;flex-direction:column}
+.card img{width:100%;aspect-ratio:1200/630;object-fit:cover;object-position:top;display:block;border-bottom:1px solid var(--line)}
+.card .body{padding:18px 20px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.feat:hover,.feat:focus-visible,.card:hover,.card:focus-visible{outline:none;border-color:var(--acc);box-shadow:0 0 0 2px #7f9c7d}
+.kind{font-size:13px;font-weight:800;color:var(--acc)}
+.body p{margin:0;color:var(--mute);font-size:15px}
+.go{margin-top:auto;padding-top:6px;font-weight:800;color:var(--acc)}
+.credit{font-size:13px!important;font-style:italic}
+.tag{display:inline-block;font-size:13px;font-weight:800;padding:2px 9px;border-radius:999px;background:var(--deep);color:#fff;margin-left:6px;vertical-align:2px}
+@media(max-width:820px){.feat{grid-template-columns:1fr}}
 </style>
-<main><div class="wrap">
-  <div id="projects"></div>
-  <p class="about">Built with Claude from openly published data and my own analysis. Each project page lists its data sources and methods, and the code is on GitHub.</p>
-</div></main>
-<footer><div class="wrap"><a href="https://github.com/L1laBan3">github.com/L1laBan3</a></div></footer>
+<style>
+#about .cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px 40px;margin-top:18px;max-width:1100px}
+#about p{margin:0;font-size:17px}
+@media(max-width:820px){#about .cols{grid-template-columns:1fr}}
+</style>
+<section id="about"><div class="wrap">
+  <h2>About</h2>
+  <div class="cols">
+    <p>I am pursuing an MSc in Planetary Health at the University of Edinburgh, building on a B.S. in Environmental Science, with a minor in Psychology, from Howard University. Work across government, nonprofit, research and private-sector settings has deepened my interest in climate change, sustainability, and the links between environmental and human health.</p>
+    <p>My main research interest is mangrove ecology, conservation and restoration in Guyana and the wider Guiana Shield. I am especially interested in community-based restoration, and in using remote sensing and geospatial analysis to understand and protect mangrove ecosystems.</p>
+    <p>Through my work and graduate studies, I want to keep building the research and technical skills to contribute to mangrove conservation and restoration, while exploring the connections between ecosystem health, climate resilience and human well-being.</p>
+  </div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+  <h2>Projects</h2>
+  <p class="lead">Maps, data tools and stories about mangroves and climate, from fieldwork planning to model coordination.</p>
+  <div id="featured"></div>
+  <div class="grid" id="cards"></div>
+</div></section>
+
+<style>
+.tl{margin-top:22px;border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:200px minmax(0,1fr);gap:8px 28px;padding:20px 0;border-bottom:1px solid var(--line)}
+.row .when{color:var(--mute);font-size:15px;font-weight:600;padding-top:2px}
+.row .org{color:var(--mute);margin-top:3px}
+.row ul{margin:10px 0 0;padding-left:20px}
+.row li{margin:5px 0;max-width:80ch}
+.row a{color:var(--acc);font-weight:600}
+@media(max-width:700px){.row{grid-template-columns:1fr}}
+</style>
+<section id="experience"><div class="wrap">
+  <h2>Research and work experience</h2>
+  <div class="tl" id="exp"></div>
+</div></section>
+
+<section id="education"><div class="wrap">
+  <h2>Education</h2>
+  <div class="tl" id="edu"></div>
+</div></section>
+
+<style>
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:22px;margin-top:22px}
+.skills h3{font-size:16px;color:var(--mute);margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:15px}
+.outs{margin:28px 0 0;padding-left:20px;max-width:80ch}
+.outs li{margin:8px 0}
+</style>
+<section id="skills"><div class="wrap">
+  <h2>Skills</h2>
+  <div class="skills" id="skl"></div>
+  <h3 style="margin-top:36px">Selected outputs</h3>
+  <ul class="outs">
+    <li><a href="https://storymaps.arcgis.com/stories/990575b00b5e4c1483c56f3871afa028">Without my Home, Your Home is Next: Mangrove Destruction in the Guiana Shield</a>. ArcGIS StoryMap, 2023.</li>
+    <li><a href="https://www.usgs.gov/programs/climate-adaptation-science-centers/news/howard-university-student-reflects-casc-internship">Howard University Student Reflects on CASC Internship Experience</a>. USGS Climate Adaptation Science Centers, 2022.</li>
+  </ul>
+</div></section>
+
+<section id="service"><div class="wrap">
+  <h2>Service and leadership</h2>
+  <div class="tl" id="svc"></div>
+</div></section>
+
+<style>
+footer{background:var(--deep);color:#d7e3d6;padding:26px 0;font-size:14px}
+footer p{margin:0 0 6px}
+</style>
+<footer><div class="wrap">
+  <p>Interactive projects were built with Claude from openly published data and my own analysis. Each project page lists its sources and methods.</p>
+  <p>Email <a href="mailto:shaniabrace@gmail.com">shaniabrace@gmail.com</a> · <a href="https://www.linkedin.com/in/shaniabrace/">LinkedIn</a> · <a href="https://github.com/L1laBan3">GitHub</a></p>
+</div></footer>
 
 <script>
 {
-/* Add a project: copy one entry and fill it in. Newest first. */
-const PROJECTS = [
-  {
-    title: 'Guiana coast mangrove explorer',
-    url: '/Interactive-Maps/',
-    img: 'img/guiana-mangroves.jpg',
-    alt: 'Map of the Suriname and French Guiana coast with mangrove gain in blue and loss in red along the shoreline',
-    text: 'Forty years of mangrove gain and loss along Suriname and French Guiana, Landsat before-and-after views of the biggest changes, planned survey flights, and the weather that decides when to fly them.',
-    data: 'Zhang et al. (2026) mangrove maps · ERA5 · Landsat · ESA WorldCover · NOAA ONI'
-  }
-];
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
-document.getElementById('projects').innerHTML = PROJECTS.map(p => `
-  <a class="proj" href="${esc(p.url)}">
-    <img src="${esc(p.img)}" alt="${esc(p.alt)}">
-    <div><h2>${esc(p.title)}</h2><p>${esc(p.text)}</p><p class="data">${esc(p.data)}</p><span class="go">Open the explorer →</span></div>
-  </a>`).join('');
+const $ = id => document.getElementById(id);
+
+/* ---- Projects: the first is featured. To add one, copy an entry. ---- */
+const PROJECTS = [
+  {title: 'Guiana Coast Mangrove Explorer', kind: 'Interactive map · 2026', url: '/Interactive-Maps/', img: 'img/guiana-mangroves.jpg',
+   alt: 'Map of the Suriname and French Guiana coast with mangrove gain in blue and loss in red along the shoreline',
+   text: 'Forty years of mangrove gain and loss along Suriname and French Guiana, Landsat before-and-after views of four hotspots, planned survey flights, and 20 years of ERA5 weather for timing airborne surveys. Part of my BlueFlux-Guiana MSc dissertation with Spark Climate Solutions.',
+   go: 'Open the explorer'},
+  {title: 'A Home Worth Protecting', kind: 'MSc coursework · Data-visualisation video · 2026', grade: 'Distinction · 88/100', url: 'a-home-worth-protecting/', img: 'img/home-worth-protecting.jpg',
+   alt: 'Title card reading A Home Worth Protecting over a calm beach and blue sky',
+   text: 'A narrated video that uses data to show why the Guiana Shield’s coastal mangroves matter, what threatens them, and which policies could protect them, following Turbo the sloth.',
+   go: 'Watch the video'},
+  {title: 'Without My Home, Your Home is Next: the diorama', kind: 'MSc coursework · 3D-printed artefact · 2026', grade: 'Distinction · 78/100', url: 'storytelling-artefact/', img: 'img/storytelling-diorama.jpg',
+   alt: '3D-printed diorama of a storm-surge wave curling towards a seawall, mangroves and houses',
+   text: 'A 3D-printed diorama of mangrove loss and storm-surge risk in Georgetown, Guyana, told through Turbo the sloth, with a critical commentary on why seawalls cannot replace mangroves.',
+   go: 'See the project'},
+  {title: 'Without my Home, Your Home is Next', kind: 'ArcGIS StoryMap · 2023', url: 'https://storymaps.arcgis.com/stories/990575b00b5e4c1483c56f3871afa028', img: 'img/storymap-cover.jpg', credit: 'Cover of the StoryMap; image sources are credited in its references.',
+   alt: 'Cover of the StoryMap: an aerial photo of a mangrove belt beside a coastal town, with the story title',
+   text: 'An interactive story on mangrove destruction in the Guiana Shield, made during my freshwater externship with National Geographic Society and The Nature Conservancy.',
+   go: 'Read the StoryMap'}
+];
+const [f, ...rest] = PROJECTS;
+$('featured').innerHTML = `<a class="feat" href="${esc(f.url)}"><img src="${esc(f.img)}" alt="${esc(f.alt)}"><div class="body"><span class="kind">${esc(f.kind)}</span><h3>${esc(f.title)}</h3><p>${esc(f.text)}</p><span class="go">${esc(f.go)} →</span></div></a>`;
+$('cards').innerHTML = rest.map(p => `<a class="card" href="${esc(p.url)}"><img src="${esc(p.img)}" alt="${esc(p.alt)}" loading="lazy"><div class="body"><span class="kind">${esc(p.kind)}${p.grade ? `<span class="tag">${esc(p.grade)}</span>` : ''}</span><h3>${esc(p.title)}</h3><p>${esc(p.text)}</p>${p.credit ? `<p class="credit">${esc(p.credit)}</p>` : ''}<span class="go">${esc(p.go)} →</span></div></a>`).join('');
+
+/* ---- Timeline rows ---- */
+const row = r => `<div class="row"><div class="when">${esc(r.when)}</div><div><h3>${esc(r.role)}</h3><div class="org">${esc(r.org)}</div>${r.items ? `<ul>${r.items.map(i => `<li>${typeof i === 'string' ? esc(i) : `${esc(i.t)} <a href="${esc(i.url)}">${esc(i.link)}</a>`}</li>`).join('')}</ul>` : ''}</div></div>`;
+
+const EXP = [
+  {when: 'Sept 2026 – present', role: 'BlueFlux-Guiana, MSc dissertation project', org: 'University of Edinburgh and Spark Climate Solutions', items: [
+    'Mapped mangrove canopy cover and change along the coasts of Suriname and French Guiana in Google Earth Engine using 30 m satellite-derived data (1984–2023), and used before-and-after Landsat imagery to examine four hotspots of mangrove gain and loss.',
+    'Analysed 20 years of ERA5 weather data to compare morning and afternoon conditions for planned airborne surveys, finding a consistently higher share of convective rainfall in the afternoon.',
+    {t: 'Built an interactive web explorer that brings together mangrove change maps, annual area trends and planned flight lines to support survey planning:', link: 'Guiana Coast Mangrove Explorer', url: '/Interactive-Maps/'},
+    'Used Claude to help write and debug parts of the analysis code and to build the explorer.']},
+  {when: 'June 2026 – present', role: 'WIEMIP Intern', org: 'Spark Climate Solutions · Warming-Induced Emissions Model Intercomparison Project', items: [
+    'Analysed LPJ-EOSIM NetCDF outputs in Python to visualise methane emissions, ecosystem productivity, and vegetation, soil and fire carbon.',
+    'Reviewed plant functional type parameters and contributed ammonia emission factors for SPITFIRE fire emissions research.',
+    'Built a GitHub-based dashboard to track model simulations across participating teams.',
+    {t: 'Supported planning for the July 2026 WIEMIP workshop with the Aspen Global Change Institute, which brought researchers together to coordinate climate modelling of warming-induced emissions.', link: 'Workshop programme', url: 'https://www.agci.org/workshops/701Nu00000fjymoIAA/warming-induced-emissions-model-intercomparison-project-wiemip'},
+    'Used Claude to help write and debug parts of the analysis code and to build the dashboard.']},
+  {when: 'Aug – Oct 2025', role: 'Volunteer mangrove research', org: 'With a research mentor', items: [
+    'Learned Google Earth Engine through a mentor’s mangrove research and applied it to explore coastal change and habitat patterns.']},
+  {when: 'Sept 2024 – May 2025', role: 'Student Service Contractor', org: 'Oak Ridge Associated Universities · U.S. Environmental Protection Agency', items: [
+    'Produced science communication materials, including newsletters, press releases and social media content, for the Office of Research and Development.']},
+  {when: 'May – Aug 2024', role: 'Environmental Intern', org: 'NASA Student Airborne Science Activation', items: [
+    'Learned how TEMPO atmospheric column and near-surface data products are retrieved, how they vary over time, and what they reveal about air quality in built environments.']},
+  {when: 'Aug – Dec 2023', role: 'Teaching Fellow', org: 'National Education Equity Lab', items: [
+    'Led Environmental Studies recitations for dual-enrolment students and supported coursework through review sessions and office hours.']},
+  {when: 'May – Aug 2023', role: 'Climate Equity Research Intern', org: 'Clean Air Task Force', items: [
+    'Analysed environmental justice case studies and wrote reports on issues affecting the communities studied.',
+    'Took part in a five-day fieldwork trip in the Navajo Nation to learn about local environmental challenges.']},
+  {when: 'Feb – Apr 2023', role: 'Freshwater Extern', org: 'Paragon One · National Geographic Society · The Nature Conservancy', items: [
+    {t: 'Researched mangrove loss in the Guiana Shield and created an interactive ArcGIS StoryMap to communicate the findings.', link: 'StoryMap', url: 'https://storymaps.arcgis.com/stories/990575b00b5e4c1483c56f3871afa028'}]},
+  {when: 'Feb 2022 – Jan 2023', role: 'Student Intern', org: 'USGS National Climate Adaptation Science Center', items: [
+    'Contributed research and data analysis to an insect trait database for the BIF project.']}
+];
+const EDU = [
+  {when: '2026 – 2027 (expected)', role: 'MSc Planetary Health', org: 'University of Edinburgh · Edinburgh Futures Institute', items: [
+    'Interdisciplinary programme combining environmental science, public health and data analysis to study how environmental change shapes the health of people and ecosystems.',
+    'Coursework includes Insights Through Data, Introduction to Planetary Health, and Mental Health, Trauma and Resilience in the Anthropocene.']},
+  {when: '2020 – 2024', role: 'BSc Environmental Science, Minor in Psychology', org: 'Howard University · College of Arts & Sciences', items: [
+    'Coursework includes Science and Public Policy, Weather & Climate, and Environmental Inequality.']}
+];
+const SVC = [
+  {when: 'Oct 2026 – present', role: 'Planetary Health Programme Representative', org: 'University of Edinburgh', items: ['Gather and share cohort feedback with programme directors and staff to improve the student experience.']},
+  {when: 'Oct 2026 – present', role: 'Lab Officer', org: 'Edinburgh University Marine Society', items: ['Coordinate tank maintenance and cleaning for the University of Edinburgh Marine Lab.']},
+  {when: 'Ongoing', role: 'Pearlz in the Wild Committee Co-Chair', org: 'Zeta Phi Beta Sorority, Incorporated', items: ['Help coordinate clean-up events, partnerships and educational webinars that promote environmental stewardship.']}
+];
+const SKILLS = [
+  ['Geospatial', ['Google Earth Engine', 'QGIS', 'ArcGIS StoryMaps']],
+  ['Data analysis', ['Python', 'JupyterLab', 'NetCDF', 'R', 'MLwiN']],
+  ['Digital production', ['3D modelling and printing (beginner)', 'Podcast and video editing', 'Science communication']],
+  ['Languages', ['English (native)', 'German (lifelong speaker, schooled in reading and writing)']]
+];
+$('exp').innerHTML = EXP.map(row).join('');
+$('edu').innerHTML = EDU.map(row).join('');
+$('svc').innerHTML = SVC.map(row).join('');
+$('skl').innerHTML = SKILLS.map(([h, xs]) => `<div><h3>${esc(h)}</h3><div class="chips">${xs.map(x => `<span>${esc(x)}</span>`).join('')}</div></div>`).join('');
 }
 </script>
 </body>

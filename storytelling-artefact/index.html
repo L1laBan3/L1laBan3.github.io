@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌿</text></svg>">
+<title>Without My Home, Your Home is Next · Shania L. Brace</title>
+<meta name="claude:search" content="A project page for a 3D-printed storytelling diorama about mangrove loss and coastal flooding in Georgetown, Guyana, told through a sloth named Turbo. Photo gallery of the white printed model with a wave, seawall, mangroves and houses, followed by the written critical commentary, references and marker feedback.">
+<meta name="description" content="A 3D-printed diorama about mangrove loss and coastal vulnerability in Georgetown, Guyana. MSc Planetary Health coursework, University of Edinburgh.">
+<meta property="og:image" content="../img/storytelling-diorama.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f7f8f3,#0f1a14);--ink:light-dark(#13241a,#e6efe8);--mute:light-dark(#4d6152,#9fb5a5);--deep:light-dark(#2d4a33,#1b3022);--line:light-dark(#d5ddd3,#2a3d30);--card:light-dark(#ffffff,#152219);--acc:light-dark(#2d4a33,#9fc19c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Overpass,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:800;line-height:1.08;margin:0}
+h2{font-size:clamp(26px,3.6vw,36px);margin-bottom:14px}
+a{color:var(--acc)}.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+.read{max-width:70ch}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--deep);color:#f2f6ef;padding:22px 0 34px}
+header a.back{color:#d7e3d6;text-decoration:none;font-weight:600;font-size:15px;display:inline-flex;min-height:44px;align-items:center}
+header h1{font-size:clamp(34px,5.5vw,52px);margin-top:10px}
+header .sub{font-size:19px;color:#d7e3d6;margin:10px 0 0;max-width:60ch}
+.meta{display:flex;flex-wrap:wrap;gap:8px 12px;margin-top:20px;font-size:15px}
+.meta span{border:1px solid #6f8f72;border-radius:999px;padding:5px 12px}
+.meta .grade{background:#f2f6ef;color:#1b3022;border-color:#f2f6ef;font-weight:800}
+.hero{width:100%;display:block;max-height:72vh;object-fit:cover}
+</style>
+<header><div class="wrap">
+  <a class="back" href="/">← Shania L. Brace · Portfolio</a>
+  <h1>Without My Home, Your Home is Next</h1>
+  <p class="sub">A 3D-printed diorama about mangrove loss and coastal vulnerability in Georgetown, Guyana, told through the eyes of Turbo, a sloth who has lost her home.</p>
+  <div class="meta">
+    <span class="grade">Distinction · 78/100</span>
+    <span>Introduction to Planetary Health</span>
+    <span>MSc Planetary Health, University of Edinburgh</span>
+    <span>2026</span>
+  </div>
+</div></header>
+<img class="hero" src="img/window.jpg" alt="The white 3D-printed diorama on a desk: a large curling wave rises behind the seawall, mangroves sit at the shore and small houses stand on the land behind">
+
+<style>
+section{padding:48px 0;border-bottom:1px solid var(--line)}
+section p{margin:0 0 16px}
+.task{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--acc);border-radius:10px;padding:18px 22px;margin-top:6px}
+.task p{margin:0}
+</style>
+<section><div class="wrap read">
+  <h2>The task</h2>
+  <div class="task"><p>Create a storytelling artefact (illustrated, audio, narrative, performance or another medium) that helps the wider public understand an urgent planetary health crisis, with a short critical commentary of about 1,000 words placing it in context.</p></div>
+  <p style="margin-top:18px">I built a physical model of Georgetown's coast: mangroves where Turbo once lived, the concrete seawall that replaced much of them, a row of homes, and an incoming storm-surge wave. The coastline was mapped in QGIS and the scene modelled in Autodesk Fusion, using some elements sourced from Thingiverse, then 3D printed.</p>
+</div></section>
+
+<style>
+.strip{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(min(86%,560px),1fr);gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}
+.strip figure{margin:0;scroll-snap-align:start;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.strip img{width:100%;height:420px;object-fit:cover;display:block}
+.strip figcaption{padding:10px 14px;font-size:15px;color:var(--mute)}
+.nav{display:flex;gap:8px;margin-top:10px}
+.nav button{min-height:44px;min-width:44px;padding:0 16px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;font:inherit;font-weight:600;cursor:pointer}
+</style>
+<section><div class="wrap">
+  <h2>The diorama</h2>
+  <div class="strip" id="strip" tabindex="0" aria-label="Photos of the diorama"></div>
+  <div class="nav"><button type="button" id="prev">Previous</button><button type="button" id="next">Next</button></div>
+</div></section>
+
+<style>
+.refs{font-size:15px;padding-left:20px}
+.refs li{margin:8px 0;overflow-wrap:anywhere}
+</style>
+<section><div class="wrap read">
+  <h2>Critical element</h2>
+  <p>When a person hears about mangroves, sometimes the image they may conjure is trees that have roots that look like spider legs, and they are found next to a body of water. But mangroves are more than big trees with spider-leg-looking roots. In Guyana and the rest of the world, mangroves are responsible for protecting and stabilizing coastlines, housing an array of biodiversity, acting as efficient carbon storage, and providing ecosystem services for the communities that rely on them (Bimrah et al., 2022). A small country at the northern tip of South America, Guyana has a low-lying coast that is 2 m below high tide level (topographic-map.com, n.d.) and is facing coastal vulnerability due to mangrove degradation along its coast. To educate more of the general public about the vulnerabilities coastal environments face when mangroves degrade and why they provide powerful ecosystem services for biodiversity and the communities that rely on them, the story is told through a small 3D-printed diorama. It conveys how the destruction of the sloth Turbo’s home later leads to vulnerable and threatened communities.</p>
+  <p>As mentioned, Guyana has a low-lying coast, which puts cities like Georgetown, the capital, at a higher risk of flooding. Georgetown has had much of its mangrove forests destroyed due to 20–30 years of agriculture and aquaculture (Anthony &amp; Gratiot, 2012). These forests have been replaced with a large concrete barrier, known as the seawall, to help protect infrastructure from high-tide and storm-surge waves. The question that then arises is: Can seawalls provide the same benefits as mangrove forests? Due to their shape and density, bottom friction, and the cross-shore width of forests, mangroves naturally help reduce waves and storm surges (Menéndez et al., 2020). Mangroves along the coast of Guyana also help trap mud and other sediments, which can stabilize the coastline and reduce coastal erosion (Anthony &amp; Gratiot, 2012). In addition to protecting and stabilizing the coast, mangroves are efficient at storing carbon and act as nurseries, breeding grounds, shelters, and food sources for the biodiversity that relies on them (Bimrah et al., 2022). Mangroves support fisheries, provide timber when destroyed by a storm, filter water, and attract tourists (IUCN, 2018). These services support the economy through fisheries and tourism, as well as the livelihoods and well-being of those who rely on them. With the continuous degradation of mangroves due to coastal development, ecosystem degradation, infrastructure, and climate-related damage, Guyana and cities like Georgetown could experience ongoing planetary health challenges.</p>
+  <p><i>Without My Home, Your Home Is Next</i> is a 3D-printed diorama inspired by an <a href="https://storymaps.arcgis.com/stories/990575b00b5e4c1483c56f3871afa028">ArcGIS Story Map</a> I created on mangrove destruction in the Guiana Shield. Using a sloth named Turbo gave me the ability to tell the story through her eyes, showing what the future holds when she is displaced from her home within the mangroves. Her displacement represents biodiversity degradation and the weakening of natural protection caused by mangrove degradation. The incoming wave approaching Georgetown’s seawall helps convey the vulnerability a coastal community faces when natural protection is destroyed and replaced by human-engineered protection that may not provide the same benefits as mangroves. The wave signals the impending destruction of infrastructure caused by flooding from high tides or a storm surge. Deciding to create a 3D model of this scene may make an otherwise hard-to-imagine situation more understandable for a general audience and elicit emotions such as empathy for the sloth, which may then translate into fear for those who are soon to face a wave of destruction. Mangroves and mangrove destruction in Guyana are very personal to me. My dad is from Guyana, and growing up, I have memories of playing on mangroves and what it felt like to return to Guyana and see those once-mangrove playgrounds disappear. During my last visit to Guyana, I witnessed flooding caused by high tides against the seawall and had discussions with some of my family members about waves crashing into the seawall. These experiences have led me to want to understand mangroves better and recognize a research gap in mangrove research within Guyana and the Guiana Shield as a whole. I felt that creating a tangible story, rather than presenting it digitally through a Story Map, was the best option to explain the importance of mangroves in Guyana. The 3D diorama allows people to visually see biodiversity loss and infer the vulnerability that can result from mangrove destruction without needing to read a research paper. The 3D model is a dramatization of mangrove degradation in Georgetown and does not represent the entire coast of Guyana, making it difficult to generalize the story to other parts of the world. In addition, the absence of social and political context limits the viewer’s ability to understand why mangrove degradation took place and what policies are or are not in place to protect mangroves.</p>
+  <p>Root by root, the spider-leg-like roots of mangroves protect and stabilize coastlines while supporting the livelihoods of communities and the biodiversity that relies on the ecosystem services they provide. It is important that communities and governments near mangroves provide appropriate conservation, restoration, and coastal management to protect them. By donating to NGOs focused on mangrove protection, educating people around the world, and creating legislation that protects mangroves, we can help save Turbo and coastal communities. The more we educate people through tangible and palatable methods about the importance of mangroves in naturally protecting our environment, the easier it will be to connect healthy mangrove forests to improved human and environmental well-being for communities.</p>
+  <h3 style="margin:30px 0 6px">References</h3>
+  <ul class="refs">
+    <li>Anthony, E. J., &amp; Gratiot, N. (2012). Coastal engineering and large-scale mangrove destruction in Guyana, South America: Averting an environmental catastrophe in the making. <i>Ecological Engineering</i>, 47, 268–273. <a href="https://doi.org/10.1016/j.ecoleng.2012.07.005">https://doi.org/10.1016/j.ecoleng.2012.07.005</a></li>
+    <li>Bimrah, K., Dasgupta, R., Hashimoto, S., Saizen, I., &amp; Dhyani, S. (2022). Ecosystem Services of Mangroves: A Systematic Review and Synthesis of Contemporary Scientific Literature. <i>Sustainability</i>, 14(19), 12051. <a href="https://doi.org/10.3390/su141912051">https://doi.org/10.3390/su141912051</a></li>
+    <li><i>City of Georgetown topographic map, elevation, terrain</i>. (n.d.). Topographic Maps. Retrieved 2 November 2026, from <a href="https://en-us.topographic-map.com/map-bx76nx/City-of-Georgetown/">https://en-us.topographic-map.com/map-bx76nx/City-of-Georgetown/</a></li>
+    <li>IUCN. (2018, October 25). <i>Increasing the Success of Mangrove Conservation Investments</i>. The Mangrove Alliance. <a href="https://www.mangrovealliance.org/news/new-study-increasing-the-success-and-effectiveness-of-mangrove-conservation-investments">https://www.mangrovealliance.org/news/new-study-increasing-the-success-and-effectiveness-of-mangrove-conservation-investments</a></li>
+    <li>Menéndez, P., Losada, I. J., Torres-Ortega, S., Narayan, S., &amp; Beck, M. W. (2020). The Global Flood Protection Benefits of Mangroves. <i>Scientific Reports</i>, 10(1), 4404. <a href="https://doi.org/10.1038/s41598-020-61136-6">https://doi.org/10.1038/s41598-020-61136-6</a></li>
+    <li>Winterwerp, J. C., Albers, T., Anthony, E. J., Friess, D. A., Mancheño, A. G., Moseley, K., Muhari, A., Naipal, S., Noordermeer, J., Oost, A., Saengsupavanich, C., Tas, S. A. J., Tonneijck, F. H., Wilms, T., Van Bijsterveldt, C., Van Eijk, P., Van Lavieren, E., &amp; Van Wesenbeeck, B. K. (2020). Managing erosion of mangrove-mud coasts with permeable dams – lessons learned. <i>Ecological Engineering</i>, 158, 106078. <a href="https://doi.org/10.1016/j.ecoleng.2020.106078">https://doi.org/10.1016/j.ecoleng.2020.106078</a></li>
+  </ul>
+</div></section>
+
+<style>
+.fb{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;margin-top:8px}
+.fb div{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.fb h3{font-size:17px;margin-bottom:6px}
+.fb p{margin:0;font-size:15.5px}
+.overall{font-size:19px;max-width:70ch}
+footer{background:var(--deep);color:#d7e3d6;padding:22px 0;font-size:14px}
+footer a{color:#f2f6ef}
+</style>
+<section><div class="wrap">
+  <h2>Marker feedback</h2>
+  <p class="overall">“Overall, this is an excellent artefact with a powerful diorama that connects with both personal experiences and reflection on more-than-human perspectives. A little more on the perspectives of animals and further detail on ecosystem services would have provided additional context to a broader readership who are unfamiliar with ecosystems and anthropocentrism.”</p>
+  <div class="fb" id="fb"></div>
+</div></section>
+
+<footer><div class="wrap"><a href="/">← Back to portfolio</a> · Email <a href="mailto:shaniabrace@gmail.com">shaniabrace@gmail.com</a> · <a href="https://www.linkedin.com/in/shaniabrace/">LinkedIn</a></div></footer>
+
+<script>
+{
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
+const PHOTOS = [
+  ['wave-side.jpg', 'The storm-surge wave curling towards the seawall, with mangroves at the shore and homes behind', 'The wave closes in on the seawall and the homes behind it.'],
+  ['angle.jpg', 'The diorama from above at an angle: wave, seawall, two mangrove clusters and six houses', 'The full scene: the wave, the seawall, the remaining mangroves and Georgetown’s homes.'],
+  ['desk.jpg', 'Close view of the 3D-printed mangrove roots and houses, with the wave in the foreground', 'Spider-leg mangrove roots beside the houses, with the wave in the foreground.'],
+  ['overhead.jpg', 'Low-angle view of the land block, mangroves and wave', 'The land, mangroves and wave from a lower angle.'],
+  ['top.jpg', 'Top-down view of the diorama showing the shape of the coastline', 'From above, the coastline mapped in QGIS sets the shape of the land.'],
+  ['top-portrait.jpg', 'Top-down view with the wave at the top and the houses below', 'Another view from above, with the wave behind the seawall.']
+];
+document.getElementById('strip').innerHTML = PHOTOS.map(([f, alt, cap], i) => `<figure><img src="img/${esc(f)}" alt="${esc(alt)}" ${i > 1 ? 'loading="lazy"' : ''}><figcaption>${esc(cap)}</figcaption></figure>`).join('');
+const s = document.getElementById('strip');
+const move = d => s.scrollBy({left: d * s.firstElementChild.getBoundingClientRect().width, behavior: 'smooth'});
+document.getElementById('prev').onclick = () => move(-1);
+document.getElementById('next').onclick = () => move(1);
+s.addEventListener('keydown', e => { if (e.key === 'ArrowRight') move(1); if (e.key === 'ArrowLeft') move(-1); });
+
+const FB = [
+  ['Engagement with academic literature', 'Connection with academic literature is very good. There is very good reflection and use of key reports and academic articles on the role of mangroves as a coastal defence and economic asset. As noted below, a little more general background on ecosystem services would be useful to a broader readership.'],
+  ['Knowledge and understanding', 'The background of the role of mangroves as a key natural costal defence – particularly in the Guiana Shield – is explained very well. A connection is made between ecosystem services and the role of mangroves as a coastal defence and to support biodiversity and nursey grounds for fish. A little more detail on ecosystem services – including a definition – would be useful to support a broader understanding of the connections between this habitat as an ecosystem service and the categories highlighted in the main body.'],
+  ['Originality', 'The use of 3D printing to develop a model and still capture of a storm surge event provides an outstanding example of design and originality from multiple perspectives. The protecting role of mangroves in this diorama has an excellent communication given its dynamic, expressive equalities.'],
+  ['Quality of expression', 'The quality of expression, contextualising the diorama is excellent. The focus on perspective from a more-than-human centring on a sloth and building from personal reflections and experience in Guyana provide a grounding that tell this story from a personal and inclusive (beyond human) perspective. Reflection on the authors personal experience and identification of the importance of mangrove ecosystems in the mutual protection of the environment are captured very well.'],
+  ['Quality of reflection', 'The narrative reflection, particularly in the latter half of the reflection, is excellent. This section connections not only the artefact with literature but also personal experiences and carries this through into the connections between conservation and human well-being.']
+];
+document.getElementById('fb').innerHTML = FB.map(([h, t]) => `<div><h3>${esc(h)}</h3><p>“${esc(t)}”</p></div>`).join('');
+}
+</script>
+</body>
+</html>
